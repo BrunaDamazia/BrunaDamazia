@@ -8,7 +8,7 @@
 * 🎓 Cursando Análise e Desenvolvimento de Sistemas
 * 💼 Atualmente trabalhando como voluntária no Front-end na organização GID.
 
-................................................................................................................................
+.....
 
 ## Tech Stack
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
