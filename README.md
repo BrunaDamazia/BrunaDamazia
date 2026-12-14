@@ -5,12 +5,9 @@
 
 ### Front-End Developer & UI/UX Designer
 
-* 🌍 Resido em Ceará - Brasil
+* 🌍 Resido no Brasil
 * 🎓 Cursando Análise e Desenvolvimento de Sistemas
-* 💼 Atualmente trabalhando como voluntária em UI/UX Design e Front-end na organização GID.
-* 🖥️ Veja meu portfólio em [Bruna Damazia](http://brunadamazia.vercel.app)
-* ✉️ Você pode me contatar em [brunadamazia.dev@gmail.com](mailto:brunadamazia.dev@gmail.com)
-* 🌱 Atualmente estou estudando React.JS
+* 💼 Atualmente trabalhando como voluntária no Front-end na organização GID.
 
 ## Tech Stack
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
